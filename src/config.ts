@@ -1,7 +1,6 @@
 export const YAPE_NUMBER = '924114329'
 export const YAPE_NAME = 'Yefrim Rey*'
-// TODO: reemplazar por el link real del canal
-export const WHATSAPP_CHANNEL = 'https://whatsapp.com/channel/0029Vb'
+export const WHATSAPP_CHANNEL = 'https://whatsapp.com/channel/0029VbEJGGmFSAtCXcOFCF0V'
 export const TELEGRAM = 'https://t.me/+51924114329'
 // Sorteo: 16 dic 2026, 7 pm hora Perú (UTC-5)
 export const SORTEO_DATE = '2026-12-16T19:00:00-05:00'
