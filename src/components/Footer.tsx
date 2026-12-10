@@ -3,7 +3,7 @@ import { SOCIALS } from '../config'
 export default function Footer() {
   return (
     <footer className="border-t border-fondo-lila/15 bg-web-surface/40">
-      <div className="max-w-6xl mx-auto px-5 md:px-8 py-8 pb-28 md:pb-24 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div className="max-w-6xl mx-auto px-5 md:px-8 py-8 flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="flex flex-col items-center md:items-start gap-3">
           <img src="/img/logo.png" alt="Lulu Dinámicas" className="w-28 h-auto" />
           <p className="text-xs font-semibold text-text-light-muted">© {new Date().getFullYear()} Lulu Dinámicas. Solo Perú • Mayores de 18 años.</p>

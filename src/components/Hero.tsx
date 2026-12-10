@@ -28,7 +28,7 @@ export default function Hero() {
               <a key={href} href={href} className="text-xs font-extrabold hover:text-morado transition-colors">{label}</a>
             ))}
           </div> */}
-          <a href="#como-participar" className="min-h-11 px-5 rounded-full bg-amarillo text-on-amarillo glow-yellow font-extrabold text-sm md:text-base inline-flex items-center">
+          <a href="#como-participar" className="hidden md:inline-flex min-h-11 px-5 rounded-full bg-amarillo text-on-amarillo glow-yellow font-extrabold text-base items-center">
             Participar por S/2
           </a>
         </nav>
