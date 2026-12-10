@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { SORTEO_DATE } from '../config'
+import { SORTEO_DATE, SORTEO_TEXTO_CORTO } from '../config'
 
 const target = new Date(SORTEO_DATE).getTime()
 
@@ -35,7 +35,7 @@ export default function Countdown() {
   return (
     <div className="flex flex-col gap-2" role="timer" aria-label="Cuenta regresiva para el sorteo">
       <span className="text-xs font-extrabold uppercase tracking-widest text-amarillo">
-        Sorteo en vivo • 16 dic • 7:00 pm
+        Sorteo en vivo • {SORTEO_TEXTO_CORTO}
       </span>
       <div className="flex gap-2 md:gap-3">
         {units.map(([n, label]) => (

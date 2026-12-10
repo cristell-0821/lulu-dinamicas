@@ -1,4 +1,4 @@
-import { YOUTUBE } from '../config'
+import { SORTEO_TEXTO_LARGO, YOUTUBE } from '../config'
 
 export default function EnVivo() {
   return (
@@ -11,7 +11,7 @@ export default function EnVivo() {
       <span className="text-xs font-extrabold text-turquesa uppercase tracking-widest">Sorteo en vivo</span>
       <h2 className="font-impact uppercase text-3xl md:text-5xl tracking-wide -mt-2">Mira el sorteo por YouTube</h2>
       <p className="font-bold text-text-light-muted text-pretty max-w-xl">
-        Los ganadores se eligen en directo el <strong className="text-white">16 de diciembre a las 7:00 pm</strong>. Suscríbete y activa la campanita para no perdértelo.
+        Los ganadores se eligen en directo el <strong className="text-white">{SORTEO_TEXTO_LARGO}</strong>. Suscríbete y activa la campanita para no perdértelo.
       </p>
       <a href={YOUTUBE} target="_blank" rel="noopener noreferrer" className="mt-2 min-h-13 px-8 rounded-full bg-amarillo text-on-amarillo glow-yellow font-extrabold inline-flex items-center justify-center transition-transform active:scale-95">
         Ir al canal de YouTube
