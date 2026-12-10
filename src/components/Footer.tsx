@@ -15,7 +15,7 @@ export default function Footer() {
               <li key={s.name}>
                 <a href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name}
                   className="w-12 h-12 rounded-full bg-web-surface subtle-border flex items-center justify-center text-white hover:bg-morado hover:text-amarillo transition-colors">
-                  <svg className="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={s.path} /></svg>
+                  <svg className="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={s.path} fillRule={s.evenodd ? 'evenodd' : 'nonzero'} /></svg>
                 </a>
               </li>
             ))}

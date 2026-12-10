@@ -1,5 +1,6 @@
 import ComoParticipar from './components/ComoParticipar'
 import Condiciones from './components/Condiciones'
+import EnVivo from './components/EnVivo'
 import Footer from './components/Footer'
 import Hero from './components/Hero'
 import Premios from './components/Premios'
@@ -13,6 +14,7 @@ export default function App() {
         <Premios />
         <ComoParticipar />
         <WhatsApp />
+        <EnVivo />
         <Condiciones />
       </main>
       <Footer />
