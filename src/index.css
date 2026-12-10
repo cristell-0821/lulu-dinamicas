@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-web-bg: #240036;
+  --color-web-surface: #390054;
+  --color-web-surface-alt: #4a0066;
+  --color-morado: #8b00b0;
+  --color-morado-oscuro: #4a0066;
+  --color-turquesa: #00afaf;
+  --color-on-turquesa: #002020;
+  --color-amarillo: #ffd11a;
+  --color-on-amarillo: #240036;
+  --color-fondo-lila: #ebddfb;
+  --color-on-blanco: #20182d;
+  --color-text-light-muted: #dfc9f7;
+
+  --font-display: "Baloo 2", sans-serif;
+  --font-impact: "Anton", sans-serif;
+  --font-body: "Nunito", sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-web-bg text-white font-body antialiased; }
+
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined";
+  font-weight: normal; font-style: normal; font-size: 24px; line-height: 1;
+  display: inline-block; width: 1em; height: 1em; overflow: hidden;
+  white-space: nowrap; direction: ltr; vertical-align: middle;
+}
+.glow-yellow { box-shadow: 0 0 28px rgba(255,209,26,.52), 0 8px 20px rgba(0,0,0,.35); }
+.glow-teal { box-shadow: 0 0 22px rgba(0,175,175,.38), 0 6px 16px rgba(0,0,0,.25); }
+.glow-purple { box-shadow: 0 0 24px rgba(139,0,176,.5), 0 8px 20px rgba(0,0,0,.25); }
+.white-card { box-shadow: 0 20px 50px rgba(12,0,20,.45); }
+.subtle-border { border: 1px solid rgba(235,221,251,.18); }
+.spotlight { background: radial-gradient(circle at 50% 45%, rgba(139,0,176,.55) 0%, rgba(57,0,84,.25) 60%, transparent 100%); }
+.ticket-strip {
+  background: linear-gradient(135deg, rgba(139,0,176,.45) 0%, rgba(57,0,84,.85) 100%);
+  border: 1px solid rgba(255,209,26,.35); box-shadow: 0 20px 50px rgba(0,0,0,.4);
+}
+.whatsapp-band {
+  background: linear-gradient(120deg, rgba(139,0,176,.42) 0%, rgba(57,0,84,.65) 55%, rgba(0,175,175,.18) 100%);
+  border-top: 1px solid rgba(235,221,251,.16); border-bottom: 1px solid rgba(235,221,251,.16);
+}
+.text-shadow-hero { text-shadow: 0 8px 32px rgba(0,0,0,.55); }
