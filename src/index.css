@@ -43,3 +43,34 @@ body { @apply bg-web-bg text-white font-body antialiased; }
   border-top: 1px solid rgba(235,221,251,.16); border-bottom: 1px solid rgba(235,221,251,.16);
 }
 .text-shadow-hero { text-shadow: 0 8px 32px rgba(0,0,0,.55); }
+
+.glow-whatsapp { box-shadow: 0 0 32px rgba(37,211,102,.5), 0 8px 20px rgba(0,0,0,.35); animation: pulse-whatsapp 2.2s ease-in-out infinite; }
+@keyframes pulse-whatsapp {
+  0%, 100% { box-shadow: 0 0 20px rgba(37,211,102,.4), 0 8px 20px rgba(0,0,0,.35); }
+  50% { box-shadow: 0 0 44px rgba(37,211,102,.75), 0 8px 20px rgba(0,0,0,.35); }
+}
+@media (prefers-reduced-motion: reduce) { .glow-whatsapp { animation: none; } }
+
+/* ---- Próximamente ---- */
+.cosmic-bg {
+  background-color: #240036;
+  background-image:
+    radial-gradient(ellipse 60% 50% at 80% 40%, rgba(139,0,176,.65) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 40% at 10% 90%, rgba(0,175,175,.22) 0%, transparent 70%),
+    radial-gradient(ellipse 45% 35% at 30% 10%, rgba(255,209,26,.10) 0%, transparent 70%),
+    radial-gradient(1.5px 1.5px at 12% 18%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 27% 62%, #fff 50%, transparent 51%),
+    radial-gradient(2px 2px at 41% 24%, rgba(255,209,26,.9) 50%, transparent 51%),
+    radial-gradient(1px 1px at 55% 80%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 68% 12%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 76% 70%, #fff 50%, transparent 51%),
+    radial-gradient(2px 2px at 88% 30%, rgba(255,255,255,.9) 50%, transparent 51%),
+    radial-gradient(1px 1px at 94% 86%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 6% 52%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 35% 92%, rgba(255,209,26,.9) 50%, transparent 51%);
+}
+.float-a { animation: float 5s ease-in-out infinite; }
+.float-b { animation: float 6.5s ease-in-out -2s infinite; }
+.float-c { animation: float 7s ease-in-out -4s infinite; }
+@keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-14px) } }
+@media (prefers-reduced-motion: reduce) { .float-a, .float-b, .float-c { animation: none; } }

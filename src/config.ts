@@ -15,3 +15,7 @@ export const SOCIALS: { name: string; href: string; path: string; evenodd?: bool
   { name: 'YouTube', href: YOUTUBE, evenodd: true, path: 'M21.6 7.2a2.5 2.5 0 0 0-1.76-1.77C18.27 5 12 5 12 5s-6.27 0-7.84.43A2.5 2.5 0 0 0 2.4 7.2C2 8.78 2 12 2 12s0 3.22.4 4.8a2.5 2.5 0 0 0 1.76 1.77C5.73 19 12 19 12 19s6.27 0 7.84-.43a2.5 2.5 0 0 0 1.76-1.77C22 15.22 22 12 22 12s0-3.22-.4-4.8zM10 15V9l5.2 3-5.2 3z' },
   { name: 'Facebook', href: 'https://www.facebook.com/share/191nrpjayU/?mibextid=wwXIfr', path: 'M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.95.33-1.6 1.7-1.6H17V3.9A21 21 0 0 0 14.6 3.8c-2.5 0-4.2 1.5-4.2 4.3v2.4H7.5v3.3h2.9V22h3.1z' },
 ]
+
+// true = muestra solo "Próximamente" (el sorteo anterior ya terminó)
+// false = muestra la landing completa del sorteo (actualiza SORTEO_DATE antes)
+export const MODO_PROXIMAMENTE = true

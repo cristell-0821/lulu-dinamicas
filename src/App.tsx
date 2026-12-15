@@ -4,9 +4,13 @@ import EnVivo from './components/EnVivo'
 import Footer from './components/Footer'
 import Hero from './components/Hero'
 import Premios from './components/Premios'
+import Proximamente from './components/Proximamente'
 import WhatsApp from './components/WhatsApp'
+import { MODO_PROXIMAMENTE } from './config'
 
 export default function App() {
+  if (MODO_PROXIMAMENTE) return <Proximamente />
+
   return (
     <div className="w-full min-h-screen flex flex-col">
       <Hero />
