@@ -1,5 +1,6 @@
 import ContactoWhatsApp from './ContactoWhatsApp'
 import Footer from './Footer'
+import Ganadores from './Ganadores'
 import Icon from './Icon'
 import PasosCanal from './PasosCanal'
 import { WHATSAPP_CHANNEL, YOUTUBE } from '../config'
@@ -94,6 +95,8 @@ export default function Proximamente() {
             ))}
           </ul>
         </section>
+
+        <Ganadores />
 
         <div className="px-5 md:px-8 flex justify-center">
           <PasosCanal />

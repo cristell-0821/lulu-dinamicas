@@ -19,3 +19,6 @@ export const SOCIALS: { name: string; href: string; path: string; evenodd?: bool
 // true = muestra solo "Próximamente" (el sorteo anterior ya terminó)
 // false = muestra la landing completa del sorteo (actualiza SORTEO_DATE antes)
 export const MODO_PROXIMAMENTE = true
+
+// Carpeta de Drive con las capturas de las transferencias a los ganadores
+export const DRIVE_TRANSFERENCIAS = 'https://drive.google.com/drive/folders/1gE6TX2UP__4CSZNl2AZb5W0ZOLlwS8Jt'
